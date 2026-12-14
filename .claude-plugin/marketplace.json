@@ -1,11 +1,11 @@
 {
-  "name": "never-say-it-twice",
-  "owner": { "name": "Your name" },
+  "name": "house-rules",
+  "owner": { "name": "Afron Orana" },
   "plugins": [
     {
-      "name": "never-say-it-twice",
+      "name": "house-rules",
       "source": "./solution",
-      "description": "My entry for the Never say it twice challenge."
+      "description": "A project memory for Claude Code: keeps what was agreed, applies it where it belongs, ends it when it stops being true, and blocks it from being broken again."
     }
   ]
 }

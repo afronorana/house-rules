@@ -1,0 +1,15 @@
+{
+  "name": "house-rules",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code plugin: a project memory that keeps what was agreed, applies it where it belongs, ends it when it stops being true, and blocks it from being broken again.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}

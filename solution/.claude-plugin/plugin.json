@@ -1,5 +1,7 @@
 {
-  "name": "never-say-it-twice",
+  "name": "house-rules",
   "version": "0.1.0",
-  "description": "My entry for the Never say it twice challenge."
+  "description": "A project memory for Claude Code: keeps what was agreed (who, when, why), applies it only where it belongs, ends it when it stops being true, learns from failed commands, keeps CLAUDE.md short, and blocks a rule from being broken again. Plain Node, no model or network calls.",
+  "author": { "name": "Afron Orana" },
+  "keywords": ["memory", "rules", "claude-md", "hooks"]
 }
