@@ -4,6 +4,8 @@ A Claude Code plugin that gives Claude a project memory. You say something once 
 
 Plain Node.js (TypeScript compiled to readable JavaScript, committed in `solution/dist/`). **No model calls, no network calls, no dependencies at runtime.**
 
+**[See how it works, with diagrams →](https://claude.ai/artifact/SHWsHNiCrdAjXQR4YjHMvQ)** An illustrated walkthrough of one rule's life: how it's kept, where it goes, how it's enforced and how it ends.
+
 ## Install
 
 ```
